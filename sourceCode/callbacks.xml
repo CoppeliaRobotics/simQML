@@ -64,7 +64,7 @@
                 <description>qml engine handle</description>
             </param>
             <param name="functionName" type="string">
-                <description>function name to be called when event is received: see <script-function-ref name="onEventReceived" /></description>
+                <description>function name to be called when event is received: see onEventReceived (<script-function-ref name="onEventReceivedRaw" />)</description>
             </param>
         </params>
         <return>
