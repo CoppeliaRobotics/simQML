@@ -116,7 +116,7 @@
         <params>
         </params>
         <return>
-            <param name="version" type="table" item-type="int">
+            <param name="version" type="int[]">
                 <description>version number components as an array</description>
             </param>
         </return>
